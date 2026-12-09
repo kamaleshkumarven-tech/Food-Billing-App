@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Billing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🍔 Food Billing App</h1>
+
+    <h3>Select Food Items</h3>
+
+    <div class="menu">
+        <button onclick="addItem('Burger',100)">BRIYANI - ₹200</button>
+        <button onclick="addItem('Pizza',200)">Pizza - ₹200</button>
+        <button onclick="addItem('Sandwich',80)">Sandwich - ₹80</button>
+        <button onclick="addItem('Juice',50)">Juice - ₹50</button>
+        <button onclick="addItem('French Fries',90)">French Fries - ₹90</button>
+    </div>
+
+    <h3>Order Details</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Food</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="bill"></tbody>
+    </table>
+
+    <div class="summary">
+        <p>Subtotal: ₹<span id="subtotal">0</span></p>
+        <p>GST (5%): ₹<span id="gst">0</span></p>
+        <h2>Grand Total: ₹<span id="total">0</span></h2>
+    </div>
+
+    <button class="generate" onclick="generateBill()">Generate Bill</button>
+    <button class="print" onclick="window.print()">Print Bill</button>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
